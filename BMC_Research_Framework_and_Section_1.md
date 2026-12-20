@@ -816,3 +816,206 @@ These sources provide context, not direct evidence about Carpooled. Before the f
 
 **Research integrity:** No Carpooled survey or pilot data is represented in this addendum. All sample sizes, pilot procedures and metrics are proposed plans, not completed activities.
 
+
+
+---
+
+# Section 4 addendum — Business model validation
+
+**Research snapshot:** 20 December 2026  
+**Current product scope:** Private carpooling only. Professional transport categories are deferred.  
+**Status:** Candidate monetisation models researched; no pricing model has been selected, legally cleared or validated with Carpooled users. No pilot or revenue is claimed.
+
+## 4.1 — Purpose and scope
+
+This section evaluates how Carpooled could earn platform revenue without confusing the driver's contribution toward an existing private journey with the platform's own service revenue.
+
+The current concept is limited to private carpooling. Therefore:
+- Do not include taxi, commercial auto, van/minibus or bus commissions in the current business model.
+- Do not describe a private driver's cost contribution as Carpooled revenue.
+- Treat any platform fee as a separate charge for a clearly described platform service.
+- Do not assume that a percentage fee is automatically compatible with private cost-sharing rules. Its structure, disclosure, tax treatment and legal implications require review.
+
+The commercial question is not merely which fee produces the highest theoretical revenue. It is which model users understand and accept, covers the platform's actual costs, and remains consistent with the private-carpooling proposition.
+
+## 4.2 — Regulatory and contractual context
+
+### Central-government position
+
+A Lok Sabha answer dated 31 July 2025 stated that the Motor Vehicle Aggregator Guidelines, 2025 had been issued and that non-commercial ride-sharing was neither prohibited nor regulated by the central government under the position described in that answer. This is not a blanket legal approval for every private-carpooling platform or every fee structure. State-level rules, other applicable laws and the actual operating model still matter.
+
+### Aggregator guidelines and state discretion
+
+The Ministry of Road Transport and Highways' 2025 Aggregator Guidelines provide a revised framework for aggregators and indicate that state governments may adopt the guidelines and add provisions. The exact state position and applicability to a proposed private-carpooling service must be checked before operation.
+
+### Cost-sharing versus platform revenue
+
+BlaBlaCar's India terms, effective 15 June 2026, distinguish the driver's contribution toward actual journey costs from separate platform service fees. The terms state that the driver's contribution should be limited to actual journey costs and should not generate a benefit or profit for the driver. They separately describe service fees charged by the platform to passengers and/or drivers, with fee information disclosed in the booking flow.
+
+This is a useful example of how a platform can contractually distinguish driver cost-sharing from its own service revenue. It is not a legal ruling that Carpooled may copy the same model without review.
+
+### Competitor pricing signal
+
+Quick Ride's public pricing/help pages describe platform fees, but the publicly visible pages have shown differing fee descriptions. Do not quote a definitive Quick Ride percentage in the presentation without checking the live terms and the precise category/transaction to which it applies.
+
+**Practical conclusion:** Keep three financial flows separate in the model: (1) the driver's genuine journey-cost contribution, (2) any separately disclosed Carpooled service fee, and (3) Carpooled's own operating costs. Obtain state-specific legal and tax review before collecting fees or arranging payments.
+
+## 4.3 — Candidate revenue models
+
+### Model A — Percentage-based passenger platform fee
+
+A percentage fee is calculated from a disclosed booking or journey amount. A 10% rate can be used as a financial sensitivity, but it is not an adopted price.
+
+**Potential advantages**
+- Revenue increases with the value of the booking.
+- Easy to express as a percentage.
+- May be straightforward to compare across different booking amounts.
+
+**Risks and limitations**
+- A percentage linked to the journey contribution may be perceived as increasing the cost of sharing.
+- Users may not understand whether the percentage is part of the driver's contribution or a separate platform charge.
+- Payment-processing cost depends on whether the gateway processes the full journey amount or only the platform fee.
+- The fee's compatibility with the private cost-sharing model, platform terms and applicable law requires review.
+- A positive contribution in a spreadsheet does not establish willingness to pay or business profitability.
+
+**Validation required:** Test clear fee disclosures at different journey values, measure acceptance, obtain payment-provider settlement details and complete legal/tax review.
+
+### Model B — Fixed passenger service fee
+
+A fixed amount is charged for a completed booking, independent of the journey amount. Illustrative test points could include ₹5 and ₹10; these are research scenarios, not proposed final prices.
+
+**Potential advantages**
+- Easier for passengers to understand before confirming.
+- Does not rise automatically with the driver's journey-cost contribution.
+- Revenue per completed booking is more predictable when booking volume is known.
+
+**Risks and limitations**
+- The same fee can feel proportionally expensive on a short or low-cost journey.
+- A low fee may not cover payment processing and support costs.
+- Charging on a failed match or cancelled booking could create dissatisfaction; the charge event and refund rules must be explicit.
+- Payment gateway minimums, taxes and payment-method mix may materially affect the net amount retained.
+
+**Validation required:** Compare acceptance of a fixed fee against a no-fee baseline and test whether the fee is understood as payment for a platform service.
+
+### Model C — Freemium passenger membership
+
+Basic discovery could remain free, with an optional paid membership for non-essential convenience features, if those features are actually implemented and deliver measurable value.
+
+Possible future premium features to evaluate include saved recurring searches, additional journey alerts or advanced matching preferences. These are product concepts, not claims about current functionality.
+
+**Potential advantages**
+- Reduces the barrier to trying the service.
+- Can create recurring revenue if users receive ongoing value.
+- Avoids charging every occasional user for every booking.
+
+**Risks and limitations**
+- Users may not subscribe before the marketplace has enough compatible journeys.
+- A subscription can be poor value for occasional users.
+- Essential safety, identity, complaint and booking-transparency features should not be paywalled.
+- Subscription renewal, cancellation and refund terms must be clear.
+
+**Market signal:** Mint reported in June 2026 that BlaBlaCar planned to introduce a premium membership in India from 2027, while exploring a freemium approach. This is evidence that subscription-led monetisation is being considered by an established platform, not proof that Indian Carpooled users will pay for membership.
+
+**Validation required:** Test stated interest and, later, actual conversion/renewal behaviour only after the product provides the promised premium value.
+
+### Model D — Driver subscription
+
+A private vehicle owner could optionally pay for tools that help manage listings or recurring journey preferences, if such tools are implemented and provide clear value.
+
+**Potential advantages**
+- Potentially predictable recurring revenue.
+- Less directly tied to the value of an individual journey.
+- Could suit frequent users if the service demonstrably saves time.
+
+**Risks and limitations**
+- Charging drivers before passenger demand is established could reduce supply.
+- A subscription may be unattractive to occasional drivers.
+- It may create pressure to list journeys for financial return, which would conflict with the principle that private drivers should share costs on journeys they already intend to make.
+- No willingness-to-pay evidence currently supports this model.
+
+**Validation required:** Defer until repeat usage and driver-side value are demonstrated. Do not make driver payment a prerequisite for basic participation in an early validation pilot.
+
+## 4.4 — Comparative assessment
+
+| Model | Revenue predictability | User-price clarity | Main risk | Current assessment |
+|---|---|---|---|---|
+| Percentage passenger fee | Depends on booking value and completed volume | Moderate; percentage must be clearly separated from cost contribution | May be perceived as increasing the cost of sharing; legal and payment-flow questions | Keep as a sensitivity, not a selected policy |
+| Fixed passenger fee | Depends mainly on completed booking volume | High if disclosed upfront | Can be disproportionately high on short journeys | Strong candidate for controlled testing |
+| Passenger freemium | Potentially recurring, but conversion is unknown | High if free/paid boundaries are clear | Weak perceived value before marketplace liquidity | Consider only after core utility exists |
+| Driver subscription | Potentially recurring | High if benefits are explicit | Could deter driver supply or distort participation incentives | Defer until driver value is proven |
+
+No model can be selected solely from this comparison. The decision depends on measured user acceptance, completed-booking volume, payment costs, support burden, legal review and the features actually delivered.
+
+## 4.5 — Payment collection and contribution economics
+
+The payment flow can materially change the economics.
+
+**Scenario 1: Gateway processes the full journey amount.**  
+If the platform collects the entire amount and later settles the driver's share, gateway charges may apply to the full amount processed. The platform must also account for settlement timing, refunds, chargebacks, reconciliation and any applicable payment-provider requirements.
+
+**Scenario 2: Gateway processes only a separately collected platform fee.**  
+If the driver and passenger settle the journey contribution separately and the platform collects only its own service fee, the gateway charge may apply to a smaller amount. This can improve the modelled contribution, but it is only a valid assumption if the actual payment arrangement, contracts, user disclosures and legal requirements support it.
+
+Do not assume split settlement, direct payment or a particular payment structure without confirmation from the payment provider and legal review.
+
+For every candidate price, calculate:
+
+- **Gross platform revenue** = service fee actually retained by Carpooled.
+- **Payment cost** = gateway charges and applicable taxes on those charges.
+- **Other variable cost** = per-booking maps/routing, verification, support, refunds and notifications.
+- **Contribution per completed booking** = gross platform revenue − payment cost − other variable costs.
+- **Monthly contribution** = contribution per booking × completed bookings.
+- **Company break-even** = total monthly fixed costs divided by contribution per booking, provided contribution is positive.
+
+The existing Section 2 scenarios are illustrative and do not include all operating costs. Their infrastructure and payment assumptions must be reconciled with the final payment architecture before being presented as a forecast.
+
+## 4.6 — Recommended validation sequence
+
+The recommended sequence is a research plan, not a decision to launch or charge users:
+
+1. **Keep the initial proposed pilot simple.** Test the private-carpooling workflow and basic user experience without assuming that a fee has already been accepted.
+2. **Measure actual operating costs.** Record API usage, payment-provider charges, support time, refunds, cancellations and other variable costs using real pilot data if a pilot is approved and conducted.
+3. **Test price comprehension.** Show participants clearly separated examples of a fixed passenger service fee and a percentage-based service fee. Ask what they understand the fee to pay for and whether they would accept it.
+4. **Compare willingness with behaviour.** Treat survey answers as stated preference. Do not describe them as actual willingness to pay until a real, properly disclosed transaction or equivalent behavioural test supports that conclusion.
+5. **Review legal and tax treatment.** Confirm the applicable state position, the service-fee structure, payment collection, consumer disclosures, refunds and tax treatment before real fee collection.
+6. **Select a model only after evidence.** Choose the simplest model that users understand, supports the cost-sharing proposition and has a credible path to covering operating costs.
+
+Do not paywall essential trust or safety measures. Do not encourage drivers to make journeys solely to earn platform-related income.
+
+## 4.7 — Key assumptions and unanswered questions
+
+| Question | Current position | Evidence still required |
+|---|---|---|
+| Will passengers pay a separate platform fee? | Unknown | Neutral survey followed by behavioural validation |
+| Is a fixed fee preferable to a percentage? | Unknown | Comparative price-comprehension and acceptance tests |
+| Will users subscribe? | Unknown | Product value, conversion and renewal evidence |
+| Will drivers accept any platform charge? | Unknown | Driver interviews and observed participation |
+| Which party should pay the fee? | Not decided | User research, cost allocation and legal review |
+| Should the platform process the full journey amount? | Not decided | Payment-provider confirmation and legal/operational design |
+| What is the correct tax treatment? | Not determined | Qualified tax/accounting review |
+| Is the fee structure compatible with private cost-sharing? | Not determined | State-specific legal review and contract review |
+| Does the model cover full operating costs? | Not established | Actual cost data and complete break-even model |
+
+## 4.8 — Judge-facing explanation
+
+> Carpooled is focused on private carpooling. Our business model separates the driver's contribution towards the cost of a journey they already intend to make from any service revenue earned by the platform. We are evaluating different ways to fund the platform, including a fixed passenger service fee, a percentage-based fee and an optional membership model. Each has different effects on user acceptance, payment costs and revenue predictability. We have not selected a final price because it must be tested with users and reviewed for legal and tax suitability. In the proposed initial pilot, we intend to measure actual operating costs and test whether users understand and accept alternative fee structures. Our objective is to build a financially sustainable service without turning private cost-sharing into commercial passenger transport.
+
+## 4.9 — Section 4 conclusion
+
+**What the research supports:** Platform service revenue can be conceptually distinguished from a private driver's contribution toward actual journey costs. Public competitor terms provide an example of that distinction, and market reporting indicates that established platforms are exploring membership-based monetisation.
+
+**What remains unproven:** Carpooled users' willingness to pay, the best fee payer, the best pricing structure, actual payment costs, the legal treatment of the proposed service and full business profitability.
+
+**Recommended current position:** Keep a fixed passenger service fee as a leading candidate for testing, retain the 10% percentage fee only as a financial sensitivity, and defer subscriptions until the platform demonstrates recurring value. Do not present any of these as an adopted price or validated revenue stream.
+
+## 4.10 — Sources
+
+1. Government of India, Lok Sabha answer on carpooling and ride-sharing, 31 July 2025: https://sansad.in/getFile/loksabhaquestions/annex/185/AU2507_qH2eKc.pdf?source=pqals
+2. Ministry of Road Transport and Highways, Motor Vehicle Aggregator Guidelines 2025: https://morth.nic.in/sites/default/files/notifications_document/Motor%20Vehicle%20Aggregator%20Guidelines%202025.pdf
+3. BlaBlaCar India Terms and Conditions, effective 15 June 2026: https://legal.blablacar.com/en-in/terms-and-conditions/
+4. Mint, reporting on BlaBlaCar's India expansion and planned premium membership, 30 June 2026: https://www.livemint.com/companies/blablacar-india-expansion-long-distance-carpooling/amp-11782783395086.html
+5. Quick Ride official pricing page: https://quickride.in/pricing.php
+6. Quick Ride official help page: https://www.quickride.in/help.php
+7. Business Standard, reporting on the legal uncertainty around carpooling and state-level approaches, 3 July 2026: https://www.business-standard.com/industry/news/carpooling-india-legal-grey-area-motor-vehicle-aggregator-guidelines-126070300000_1.html
+
+**Research integrity:** Government guidance and platform terms are not a substitute for legal advice. Competitor terms describe those companies' own arrangements and do not automatically establish what Carpooled may do. Prices, membership plans and policies can change. All Carpooled prices, conversion rates, booking volumes and revenue projections remain hypothetical until tested. No actual Carpooled pilot, customer payment, subscription, revenue or profit is claimed.
