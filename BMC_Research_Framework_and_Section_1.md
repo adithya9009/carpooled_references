@@ -641,3 +641,178 @@ It is therefore **positive at the infrastructure-and-payment level**, but it can
 6. Razorpay pricing explanation and 2% + applicable GST benchmark: https://razorpay.com/blog/razorpay-payment-gateway-pricing-explained/
 
 **Research integrity:** All booking volumes, four-reload behaviour, fee rates used as Carpooled assumptions, and journey mix are illustrative. Vendor prices are public reference rates, not a Carpooled contract or quote. No actual Carpooled revenue, profit, customer demand, provider acceptance or completed journeys are claimed.
+
+---
+
+# Section 3 addendum — Market evidence and proposed pilot validation
+
+**Research snapshot:** 20 December 2026  
+**Scope:** Private carpooling only. Professional transport categories are deferred from the current Carpooled scope.  
+**Status:** Preliminary desk research completed; Carpooled-specific demand and product-market fit remain unvalidated. No pilot has yet been conducted.
+
+## 3.1 — Purpose and central question
+
+Section 3 addresses whether enough passengers and private vehicle owners have a recurring problem that Carpooled could solve, and whether they would actually use the proposed platform.
+
+The central question is not simply whether people like the idea of carpooling. It is whether compatible passengers and drivers can be matched reliably, whether both sides are comfortable completing journeys, and whether users return.
+
+## 3.2 — Preliminary external evidence
+
+### Existing Indian carpooling activity
+
+BlaBlaCar reported that India had become its largest market and announced a target/expectation of nearly 20 million passenger journeys in India during 2025. This is a company-reported figure and should not be described as an independently audited market-size estimate. It is evidence that an established private-carpooling category has substantial activity, not proof that those users would adopt Carpooled.
+
+### Commuter interest
+
+A CEEW urban-mobility study reported that 45% of surveyed private-car users had considered carpooling with colleagues, while 55% had not. The study also indicated that interest in app-based shared mobility was lower than general consideration of carpooling. These findings are useful directional evidence, but the study's sample, date, geography and exact question wording must be shown if the statistic is used in a presentation.
+
+### Adoption factors
+
+An Indian carpooling study published in 2016 identified cost savings as an important motivation and additional travel time, walking to pickup points and waiting as potential barriers. Because the study is older, it should be used as contextual evidence rather than a current measurement of customer preferences.
+
+### Trust and safety
+
+Research on carpooling adoption barriers in Delhi identified perceived safety as a significant concern. This supports including identity/trust measures, transparent trip information, user controls and clear reporting/support processes in the product hypotheses. It does not establish that any specific feature alone will make the service safe.
+
+**Interpretation:** Existing research supports the existence of a carpooling category and plausible motivations/barriers. It does not establish Carpooled's own demand, conversion, retention, willingness to pay or matching success.
+
+## 3.3 — What is known versus what remains hypothetical
+
+| Topic | Current evidence | Status for Carpooled |
+|---|---|---|
+| Existing carpooling activity in India | Public company-reported activity and published mobility research | Category-level evidence exists |
+| Commuter interest | Published survey findings indicate some interest | Directional; not Carpooled-specific |
+| Cost savings as a motivation | Identified in prior research | Plausible hypothesis |
+| Extra time and pickup inconvenience | Identified as possible adoption barriers | Must be tested with intended users |
+| Trust and safety concerns | Identified in prior research | Must inform design and pilot measures |
+| Passenger adoption of Carpooled | No Carpooled user data | Unvalidated |
+| Driver willingness to list seats | No Carpooled driver data | Unvalidated |
+| Match and completion rates | No operational pilot data | Unvalidated |
+| Repeat usage | No retention data | Unvalidated |
+| Acceptance of a 10% fee | No willingness-to-pay evidence or legal determination | Unvalidated; not an adopted pricing policy |
+
+## 3.4 — Five hypotheses to test
+
+The team currently considers the following hypotheses plausible. These are beliefs to test, not findings or proven facts:
+
+1. **Passenger demand:** Some passengers will consider sharing a private car journey when the route, timing, cost contribution and trust conditions are acceptable.
+2. **Driver supply:** Some private vehicle owners will consider listing available seats on journeys they already intend to make.
+3. **Matching feasibility:** A sufficient number of users may share compatible routes and time windows for useful matches to occur.
+4. **User acceptance:** Passengers and drivers may accept the proposed product experience and transparent cost-sharing arrangement.
+5. **Repeat usage:** Users may return when the platform reliably helps them find and complete suitable journeys.
+
+The pilot is intended to test these hypotheses using observed behaviour, not to confirm them in advance.
+
+## 3.5 — Proposed initial pilot
+
+A limited pilot is proposed as a future validation step. It has not been launched, and no pilot results are claimed.
+
+**Pilot objective:** Test whether the private-carpooling workflow can attract both sides of the marketplace and support successful, repeatable shared journeys within a defined geography and user group.
+
+**Proposed pilot scope:**
+- Select one bounded geography or a small set of compatible corridors.
+- Recruit adult participants who voluntarily agree to take part.
+- Include both potential passengers and private vehicle owners.
+- Test journey listing, discovery, matching, participant confirmation, trip status, cancellation and feedback workflows only to the extent those features are implemented.
+- Use clear participant information, consent, safety procedures and an appropriate legal/compliance review before any real-world operation.
+- Start with a limited cohort and defined operating period; do not infer nationwide demand from a small local pilot.
+
+The pilot should not be presented as an actual plan already underway. It is a proposed validation strategy for the contest.
+
+## 3.6 — Pilot success metrics
+
+| Metric | Definition | Why it matters |
+|---|---|---|
+| Passenger activation | Eligible passengers who complete the required onboarding/search action | Measures initial demand |
+| Driver activation | Eligible vehicle owners who publish a usable journey listing | Measures supply |
+| Match rate | Search requests receiving at least one compatible candidate | Tests marketplace liquidity |
+| Confirmation rate | Proposed matches accepted by the relevant participants | Tests match quality and trust |
+| Completion rate | Confirmed journeys that are reported as completed | Tests operational reliability |
+| Cancellation rate | Confirmed journeys cancelled before completion, segmented by reason | Identifies reliability problems |
+| Time to match | Time between a valid search and a compatible match | Measures discovery efficiency |
+| Repeat-use rate | Participants who complete another journey within a defined follow-up window | Tests retention |
+| Cost-sharing acceptance | Whether participants accept the disclosed contribution and understand its calculation | Tests pricing comprehension |
+| Safety/support incidents | Reports, response time and resolution status, recorded under a defined process | Tracks risk and support needs |
+| User satisfaction | Post-journey feedback using consistent questions | Identifies product improvements |
+
+Report both numerator and denominator for every percentage. For example, a completion rate should be reported as completed journeys divided by confirmed journeys, with the actual counts and measurement period.
+
+## 3.7 — Proposed survey methodology
+
+Before a pilot, a short survey can help identify current travel behaviour, pain points and willingness to consider carpooling. Survey responses are stated preferences, not proof of actual usage.
+
+**Illustrative sample target:** 100–150 adult respondents, with a proposed mix of approximately 75 potential passengers and 50 private vehicle owners. This is a planning target only, not a statistically representative sample or collected response count.
+
+**Suggested collection method:** A voluntary online questionnaire, approximately 5–8 minutes long. Record the survey period, recruitment channels, geography, eligibility criteria and response count. Avoid collecting unnecessary personal or precise location information.
+
+### Suggested neutral questions
+
+**Current travel behaviour**
+1. How frequently do you travel to work, education or other regular destinations?
+2. What is your usual mode of transport for these journeys?
+3. How often do you travel alone in a private car?
+4. Do you currently share journeys with colleagues, friends or other people?
+
+**Passenger interest**
+5. Would you consider sharing a private car journey with someone travelling along a similar route?
+6. What factors would influence that decision?
+7. How much additional travel time would you consider acceptable?
+8. What concerns might prevent you from using a carpooling platform?
+
+**Driver interest**
+9. Do you own or regularly use a private car?
+10. Would you consider sharing available seats on a journey you already intend to make?
+11. What conditions would influence your willingness to offer seats?
+12. Would you prefer to list individual journeys, recurring journeys, or either?
+
+**Product and pricing**
+13. Would a platform that helps find compatible private journeys be useful to you?
+14. Which trust, trip-information and communication features would matter most?
+15. Would you consider paying a separate platform fee? If yes, under what conditions?
+16. What would make you use such a platform repeatedly?
+
+Questions should not imply that Carpooled is already operating or that a particular fee is established. Avoid leading wording such as “Would you love an affordable, safe and convenient carpooling app?”
+
+## 3.8 — Analysis plan and limitations
+
+Survey results should be reported with:
+- Number of responses and number of valid responses for each question.
+- Respondent profile at a non-identifying level.
+- Passenger and driver responses analysed separately.
+- Actual counts alongside percentages.
+- Recruitment method and survey dates.
+- Missing responses and other limitations.
+- Clear separation between stated interest, existing behaviour and observed pilot behaviour.
+
+A convenience sample recruited through personal networks or social media is subject to selection bias. A 100–150 person survey can provide early directional feedback, but it should not be represented as a statistically representative estimate of the Indian market.
+
+Do not invent survey results, interview quotes, pilot participants, matches, completed journeys or retention figures.
+
+## 3.9 — Judge-facing explanation
+
+> Preliminary research indicates that private carpooling is an established category in India and that published mobility studies identify potential commuter interest, cost savings as a motivation, and time, convenience and trust as important adoption factors. However, we do not claim that these findings prove demand for Carpooled. We propose an initial, limited pilot to test whether passengers and private vehicle owners will actually participate, whether compatible journeys can be matched and completed, whether users accept the cost-sharing arrangement, and whether they return to use the service. We will use measured pilot results to refine the matching experience, trust measures and business model before considering wider expansion.
+
+**Recommended phrasing:** “We hypothesise that users will adopt Carpooled; the pilot will test that hypothesis.” Do not say the pilot will merely “confirm” an outcome already assumed to be true.
+
+## 3.10 — Section 3 preliminary conclusion
+
+**Category-level opportunity:** Supported by existing Indian carpooling activity and published research.
+
+**Carpooled-specific product-market fit:** Not established.
+
+**Next evidence required:** A documented survey, adult passenger/driver interviews where appropriate, and a carefully scoped pilot with measurable activation, matching, completion, cancellation and repeat-use metrics.
+
+**Presentation status:** The opportunity and proposed validation methodology can be presented. Adoption, demand, retention, willingness to pay and operational performance must remain explicitly unproven until evidence is collected.
+
+## 3.11 — Sources and research integrity
+
+The preliminary evidence discussed in this section was drawn from:
+1. BlaBlaCar's 2025 India market announcement/reporting, including its company-reported passenger activity and forecast.
+2. Council on Energy, Environment and Water (CEEW) urban mobility research on private-car users' consideration of carpooling and app-based shared mobility.
+3. An Indian carpooling adoption study published in 2016 examining motivations and barriers such as cost savings and additional travel time.
+4. Research on carpooling adoption barriers in Delhi, including perceived safety concerns.
+
+These sources provide context, not direct evidence about Carpooled. Before the final presentation, verify the exact report titles, publication dates, sample descriptions, question wording and source URLs for every statistic selected for a slide. Do not use a statistic if its original source and methodology cannot be checked.
+
+**Research integrity:** No Carpooled survey or pilot data is represented in this addendum. All sample sizes, pilot procedures and metrics are proposed plans, not completed activities.
+
