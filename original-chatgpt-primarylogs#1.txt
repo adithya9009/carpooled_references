@@ -1,0 +1,1585 @@
+# CARPOOLED
+### Idea Archive · Version 0.1
+
+**Recorded:** 18 November 2026  
+**Project:** PuThulir 3.0 – AI Edition  
+**Status:** Initial concept · Under exploration
+
+---
+
+## 01 — The original idea
+
+Carpooled is a unified marketplace for shared transportation.
+
+It connects people who need to travel with people and businesses that have available transportation capacity.
+
+The idea extends beyond conventional carpooling. It includes bikes, cars, vans, buses, taxis and other participating transport providers.
+
+**The central thought:**
+
+What if finding someone travelling in the same direction, with an available seat, were as easy as finding a product in an online marketplace?
+
+## 02 — The problem we're exploring
+
+Transportation capacity is often fragmented.
+
+- People travel along similar routes without knowing who else is making the same journey.
+- Vehicle owners may have unused passenger seats.
+- Passengers lack one convenient place to discover suitable shared journeys.
+- Finding trustworthy people to share a journey with can be difficult.
+- Existing services often focus on particular vehicle types or journey categories.
+
+These are initial problem hypotheses, not yet validated research findings.
+
+## 03 — The proposed solution
+
+One marketplace for discovering, offering and booking shared journeys.
+
+**For passengers**
+- Search for journeys.
+- Compare routes, schedules and prices.
+- Choose suitable transport providers.
+- Book available seats.
+
+**For private vehicle owners**
+- List journeys and available seats.
+- Specify routes, timings and contributions.
+- Earn money through permitted journey-sharing arrangements.
+
+**For professional providers**
+- Participate as taxi owners, bus operators, van operators and other eligible transport businesses.
+- List available journeys or seats.
+- Reach more potential passengers.
+
+## 04 — The AI vision
+
+Carpooled's AI mode is intended to reduce the effort involved in finding compatible journeys.
+
+Potential capabilities:
+
+1. **Automatic matching:** Compare routes, pickup locations, destinations, schedules and available capacity.
+2. **Recurring matching:** Identify people who repeatedly travel along compatible routes.
+3. **Permanent arrangements:** Suggest recurring groups that can become standing arrangements with everyone's consent.
+4. **Dynamic adjustments:** Reconsider matches when schedules, routes or availability change.
+
+The ambition is to make shared transportation something that can happen automatically, rather than requiring users to search for a new match every time.
+
+## 05 — Trust and reliability
+
+Trust is one of the central problems Carpooled intends to address.
+
+Possible features:
+- Identity and provider verification.
+- Vehicle and relevant document verification.
+- Ratings and reviews.
+- Transparent journey and payment information.
+- Trip histories.
+- Reporting, support and safety processes.
+
+Verification, insurance, regulatory compliance and passenger safety need further research.
+
+## 06 — Who could use it?
+
+| User | Potential use |
+|---|---|
+| Daily commuters | Repeated journeys to work |
+| Students | Suitable, approved transport arrangements |
+| Private car owners | Sharing available seats |
+| Bike owners | Sharing eligible passenger journeys |
+| Taxi owners | Finding additional passengers |
+| Bus and van operators | Making available capacity discoverable |
+| Intercity travellers | Sharing longer journeys |
+
+## 07 — What could make Carpooled different?
+
+The initial differentiation hypothesis is the combination of:
+
+- Multiple vehicle categories.
+- Private and professional transport providers.
+- A unified journey marketplace.
+- Intelligent matching across routes and schedules.
+- Recurring, AI-coordinated travel groups.
+
+This combination has not yet been proven unique. Competitor research is required.
+
+## 08 — Existing alternatives
+
+Competitors and related services identified so far:
+
+- Quick Ride
+- sRide
+- BlaBlaCar
+
+They demonstrate that shared transportation is an established market. Carpooled must establish what existing services fail to address and whether its broader model solves that gap.
+
+## 09 — Unanswered questions
+
+These are deliberately left open.
+
+- How large is the actual demand?
+- What prevents people from sharing journeys today?
+- Which trust concerns matter most?
+- Would vehicle owners participate?
+- Would professional operators participate?
+- How should private cost-sharing differ from commercial transport?
+- Which transport category should be tested first?
+- What would make people choose Carpooled over existing services?
+- Is cross-category AI matching practically useful?
+
+## 10 — Current hypothesis
+
+**Carpooled aims to make existing transportation capacity more discoverable, accessible and efficiently shared by connecting passengers, private vehicle owners and professional transport providers through one intelligent marketplace.**
+
+## 11 — Development philosophy
+
+This is not a finished product proposal.
+
+The next stage is to investigate the problem, understand its root causes, conduct primary and secondary research, study competitors and test whether the proposed solution is feasible.
+
+The original idea should remain preserved even as the concept evolves.
+
+---
+
+**ARCHIVE ENTRY: 001**
+
+*Carpooled began with a simple question: Why should an available seat go unnoticed when someone else needs to travel in the same direction?*       ..|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||   # CARPOOLED
+## Product Requirements Document (PRD) · Version 0.2
+
+**Project:** PuThulir 3.0 – AI Edition  
+**Document:** Carpooled Product Specification  
+**Version:** 0.2  
+**Date:** 18 November 2026  
+**Status:** Initial product direction established · Under exploration  
+**Previous version:** Idea Archive · Version 0.1
+
+---
+
+# 01 — Product overview
+
+Carpooled is a unified marketplace for shared transportation.
+
+It connects people who need transportation with people and businesses that have available transportation capacity.
+
+Unlike conventional ride-booking applications, Carpooled aims to support multiple transportation models through one platform:
+
+- Private recurring carpooling.
+- Scheduled shared transportation.
+- Group transportation through buses and vans.
+- Professional and on-demand taxi services.
+
+The platform combines passenger-initiated discovery, provider-initiated discovery and continuous background matching.
+
+**Central idea:**
+
+Make existing transportation capacity discoverable to people travelling along compatible routes, while using background intelligence to continuously identify opportunities for shared transportation.
+
+# 02 — The problem
+
+Transportation capacity is often fragmented.
+
+- People travel along similar routes without knowing who else is making the same journey.
+- Vehicle owners have unused passenger seats.
+- Passengers lack one convenient place to discover suitable shared journeys.
+- Finding trustworthy people to share journeys with can be difficult.
+- Existing services often focus on particular vehicle types or journey categories.
+- Regular commuters repeatedly arrange transportation despite having predictable schedules.
+
+Carpooled intends to connect these fragmented sources of transportation demand and supply.
+
+These remain problem hypotheses requiring validation.
+
+# 03 — Transportation categories
+
+Carpooled will support distinct transportation categories with different operating models.
+
+## 3.1 Private carpooling
+
+**Purpose:** Connect people who regularly travel towards the same destinations.
+
+Target users:
+- Office commuters.
+- People with recurring destinations.
+- Private vehicle owners.
+- Other eligible individuals with compatible travel schedules.
+
+Features:
+- Permanent route registration.
+- Recurring schedule registration.
+- Individual journey listings.
+- Advance journey discovery.
+- Available-seat management.
+- Compatible passenger discovery.
+- Recurring travel arrangements.
+
+A user can register a permanent journey or publish an individual journey approximately 24 hours before departure.
+
+The 24-hour period is a default discovery model, not a mandatory restriction.
+
+Carpooled continuously searches for compatible passengers and providers.
+
+## 3.2 Buses and vans
+
+**Purpose:** Connect multiple passengers travelling towards a common destination.
+
+Target users:
+- Bus operators.
+- Van operators.
+- Eligible transportation businesses.
+- Passengers requiring group transportation.
+
+Features:
+- Provider journey listings.
+- Available-capacity management.
+- Destination and route matching.
+- Multiple passenger bookings.
+- Group demand aggregation.
+- Individual passenger confirmations.
+
+Buses and vans will use vehicle-specific matching algorithms.
+
+## 3.3 Taxi services
+
+**Purpose:** Support immediate and scheduled transportation through professional providers.
+
+Target users:
+- Passengers requiring unplanned transportation.
+- Professional taxi drivers.
+- Independent eligible transportation providers.
+
+Features:
+- Immediate transportation requests.
+- Provider availability listings.
+- Scheduled professional journeys.
+- Passenger-to-provider matching.
+- Provider-to-passenger discovery.
+- Booking acceptance and cancellation management.
+
+The operating model is comparable to a delivery marketplace, but for passenger transportation rather than food.
+
+Professional providers can participate regularly or occasionally, subject to applicable requirements.
+
+## 3.4 Excluded category
+
+Bike sharing is excluded from the current product scope.
+
+It can be reconsidered separately if future research establishes a compelling reason.
+
+# 04 — Two discovery experiences
+
+Carpooled must support both search-first and network-first discovery.
+
+## 4.1 Search-first
+
+Passengers and providers can immediately search for compatible journeys.
+
+Passenger inputs may include:
+- Starting location.
+- Destination.
+- Travel date.
+- Departure time.
+- Number of passengers.
+- Transportation preference.
+
+Provider inputs may include:
+- Starting location.
+- Destination.
+- Departure time.
+- Available capacity.
+- Transportation category.
+
+Carpooled searches existing listings and displays compatible candidates.
+
+This experience is suitable for immediate, one-time and advance transportation requirements.
+
+## 4.2 Network-first
+
+Users register their regular travel patterns.
+
+Information may include:
+- Starting location.
+- Destination.
+- Regular departure time.
+- Return time.
+- Days of travel.
+- Available passenger capacity.
+- Relevant preferences.
+
+Carpooled continuously identifies compatible users.
+
+The system can suggest:
+- Recurring travel partners.
+- Compatible providers.
+- Potential shared journeys.
+- Standing transportation arrangements.
+
+Users should not have to repeat the same search every day.
+
+## 4.3 Combined experience
+
+Both discovery experiences operate within the same platform.
+
+Users can register recurring routes and still search for individual journeys.
+
+Neither experience should require a separate account or independent marketplace.
+
+# 05 — Bidirectional marketplace
+
+Both passengers and providers can publish routes and initiate matching.
+
+### Passenger-initiated discovery
+
+1. Passenger publishes a transportation requirement.
+2. Carpooled searches compatible providers.
+3. Suitable providers become discoverable.
+4. Passenger reviews available options.
+5. Both parties confirm the arrangement.
+
+### Provider-initiated discovery
+
+1. Provider publishes an available journey.
+2. Carpooled searches compatible passengers.
+3. Suitable passengers become discoverable.
+4. Provider reviews potential bookings.
+5. Both parties confirm the arrangement.
+
+### Background discovery
+
+Carpooled continuously evaluates compatible routes and schedules.
+
+It can identify opportunities even when neither party is actively searching.
+
+# 06 — AI and matching architecture
+
+AI is intended to operate primarily in the background.
+
+Carpooled is not intended to be a chatbot-based transportation application.
+
+Its intelligence layer should reduce the work required to discover, organise and maintain shared transportation arrangements.
+
+## 6.1 Matching intelligence
+
+Potential capabilities:
+
+1. Route compatibility analysis.
+2. Departure-time compatibility.
+3. Available-capacity evaluation.
+4. Recurring-pattern identification.
+5. Detour evaluation.
+6. Candidate ranking.
+7. Schedule-change detection.
+8. Alternative-provider discovery.
+9. Recurring-group suggestions.
+10. Demand forecasting.
+
+## 6.2 Matching autonomy
+
+The system supports two levels of matching:
+
+- AI recommends compatible candidates for users to review.
+- AI creates tentative match proposals requiring confirmation.
+
+AI must not independently lock bookings without the required participant confirmations.
+
+## 6.3 Vehicle-specific algorithms
+
+Different transportation categories require different matching strategies.
+
+**Private cars**
+- Route overlap.
+- Recurring schedules.
+- Available seats.
+- Pickup compatibility.
+- Acceptable detours.
+
+**Vans**
+- Group demand.
+- Passenger capacity.
+- Pickup points.
+- Destination compatibility.
+
+**Buses**
+- Larger passenger capacity.
+- Scheduled stops.
+- Occupancy.
+- Route and schedule compatibility.
+
+**Taxis**
+- Immediate availability.
+- Pickup distance.
+- Destination.
+- Provider acceptance.
+- Scheduled availability.
+
+These algorithms can share infrastructure without being forced into one universal matching model.
+
+## 6.4 AI implementation philosophy
+
+Use deterministic rules and optimisation algorithms for hard constraints and initial matching.
+
+Introduce machine-learning-based predictions where sufficient historical data and measurable benefits justify them.
+
+Safety-critical decisions must not be delegated to AI.
+
+# 07 — Candidate discovery and ranking
+
+Carpooled uses a best-match-first discovery experience.
+
+### Default discovery
+
+Display the most compatible candidates first.
+
+Ranking may consider:
+- Route compatibility.
+- Schedule compatibility.
+- Pickup convenience.
+- Available capacity.
+- Detour requirements.
+- Reliability information.
+- User-defined preferences.
+
+### Advanced Search
+
+Users can access all compatible candidates through Advanced Search.
+
+The default ranking must not restrict users to AI-selected recommendations.
+
+Users retain control over their choices.
+
+Hard requirements such as eligibility, capacity and applicable safety requirements cannot be bypassed through ranking preferences.
+
+# 08 — Booking and confirmation lifecycle
+
+The booking lifecycle must be consistent across transportation categories while accommodating category-specific rules.
+
+**Proposed states:**
+
+1. Listed / Requested.
+2. Matching.
+3. Match Proposed.
+4. Awaiting Confirmation.
+5. Locked Session.
+6. In Progress.
+7. Completed.
+
+Cancellation and dispute states operate alongside this lifecycle.
+
+## 8.1 Individual confirmation
+
+Every passenger and provider must confirm individually.
+
+This is particularly important for buses and vans.
+
+A passenger cannot automatically become part of a confirmed group because another passenger accepted.
+
+## 8.2 Group booking requirements
+
+- Each passenger confirms individually.
+- The provider confirms the arrangement.
+- Available capacity must be respected.
+- Applicable minimum occupancy requirements must be satisfied.
+- The booking locks only when all required conditions are met.
+
+## 8.3 Locked Session
+
+A Locked Session represents a confirmed transportation arrangement.
+
+After locking:
+- Participants have agreed to the arrangement.
+- The applicable cancellation policy becomes effective.
+- Financial commitments are established.
+- Changes require the relevant participants' agreement or an applicable exception.
+
+# 09 — Cancellation and compensation policy
+
+**Core decision: A party cancelling a Locked Session must settle the applicable cancellation compensation before regaining normal platform access.**
+
+This applies to both passengers and providers.
+
+### Before locking
+
+Users can withdraw from tentative matches without the locked-session cancellation penalty.
+
+### After locking
+
+1. The cancelling party is identified.
+2. Applicable compensation is calculated.
+3. The affected party is notified.
+4. The cancellation payment becomes due.
+5. Platform access is restricted until settlement.
+6. Normal access is restored after successful settlement.
+
+### Additional requirements
+
+The policy must address:
+- Cancellation timing.
+- Mutual cancellation.
+- No-shows.
+- Genuine emergencies.
+- Circumstances beyond either party's control.
+- Disputed cancellations.
+- Payment failures.
+- Situations where the other party cannot fulfil their obligations.
+
+Compensation amounts must be disclosed before confirmation and should follow transparent, fair and legally reviewed rules.
+
+A dispute and appeal mechanism is required. Account restrictions must not unfairly punish users for payment-system failures or unresolved legitimate disputes.
+
+# 10 — Trust, verification and safety
+
+Trust is a foundational requirement.
+
+Potential features:
+
+- Identity verification.
+- Provider verification.
+- Driving credential verification where applicable.
+- Vehicle documentation verification.
+- Ratings and reviews.
+- Journey histories.
+- Transparent booking information.
+- Reporting and support.
+- Emergency assistance.
+- Incident management.
+
+## 10.1 Accident responsibility
+
+Responsibility must be determined according to the actual circumstances and applicable law.
+
+The platform cannot automatically declare the driver responsible for every accident.
+
+Carpooled must establish:
+- Appropriate insurance requirements.
+- Vehicle and provider eligibility.
+- Incident reporting.
+- Documentation and evidence preservation.
+- Support and escalation procedures.
+
+## 10.2 Passenger safety
+
+Passengers must be able to decline a proposed journey.
+
+If a passenger feels unsafe during a journey, Carpooled must provide appropriate assistance and reporting mechanisms.
+
+# 11 — Pricing and monetisation
+
+Private carpooling and commercial transportation must have separate pricing systems.
+
+### Private carpooling
+
+- Journey contribution.
+- Transparent cost-sharing arrangements.
+- Agreed participant contributions.
+
+### Professional transportation
+
+- Commercial fares.
+- Provider-defined pricing where permitted.
+- Applicable platform charges.
+- Booking and payment management.
+
+Potential revenue models:
+- Booking commissions.
+- Provider subscriptions.
+- Platform service fees.
+- Other category-specific models.
+
+Initial economic priorities:
+
+1. Separate monetisation models.
+2. Optimise operational costs.
+3. Measure contribution margin for each completed journey.
+
+The business model remains unvalidated.
+
+# 12 — Product experience philosophy
+
+## The Lowest Resistance Principle
+
+**Carpooled should get out of the way and let customers follow the path of lowest resistance.**
+
+The application should minimise the effort required to discover, arrange and complete transportation.
+
+Design requirements:
+
+- Avoid unnecessary screens.
+- Avoid repeatedly requesting existing information.
+- Support continuous background matching.
+- Avoid overwhelming notifications.
+- Display relevant information at the right time.
+- Keep advanced controls accessible without making them mandatory.
+- Let users make decisions without understanding the underlying AI.
+- Keep booking and confirmation processes straightforward.
+
+The goal is to make the application feel simple despite the complexity of its underlying systems.
+
+# 13 — Operational reliability
+
+Carpooled must handle the complete journey lifecycle, not just matching.
+
+Required capabilities:
+
+- Provider cancellation management.
+- Passenger cancellation management.
+- No-show handling.
+- Schedule changes.
+- Alternative-provider discovery.
+- Journey status updates.
+- Booking support.
+- Payment reconciliation.
+- Dispute management.
+
+Reliability information should consider completed journeys, punctuality and cancellations using transparent criteria.
+
+# 14 — Data privacy and security
+
+Carpooled may handle:
+- Identity information.
+- Location information.
+- Recurring schedules.
+- Journey histories.
+- Booking and payment records.
+
+Requirements:
+
+1. Collect only necessary information.
+2. Apply appropriate access controls.
+3. Establish data retention policies.
+4. Provide meaningful privacy controls.
+5. Protect location and schedule information.
+6. Explain why matches are recommended.
+7. Allow users to reject recommendations.
+8. Provide human support for serious disputes and safety concerns.
+
+# 15 — Risk register and mitigation strategies
+
+The following table consolidates the 18 problems identified during the red-team exercise and the currently selected mitigation directions.
+
+| No. | Problem | Proposed mitigations |
+|---:|---|---|
+| 1 | Marketplace liquidity | Geographic concentration; route-based communities; availability intelligence |
+| 2 | Empty search results | Alternative suggestions; persistent requests; automatic notifications |
+| 3 | Route incompatibility | Route-overlap scoring; flexible time windows; detour constraints |
+| 4 | 24-hour listing limitations | Flexible listing windows; automatic expiration; booking lifecycle |
+| 5 | Trust and verification | Layered verification; transparent profiles; continuous monitoring |
+| 6 | Passenger safety and accidents | Insurance framework; journey safety; incident response |
+| 7 | Disintermediation | Recurring-booking convenience; platform protections; mutual incentives |
+| 8 | Poor unit economics | Separate monetisation; operational automation |
+| 9 | Conflicting business models | Separate provider types; category-specific booking flows |
+| 10 | Taxi availability | Live availability; request broadcasting; acceptance and cancellation rules |
+| 11 | Group transportation | Vehicle-specific matching algorithms; capacity management; group demand aggregation |
+| 12 | Cancellations | Reliability scores; replacement matching; transparent cancellation policies |
+| 13 | Regulatory complexity | Deferred for separate PuThulir 3.0 research |
+| 14 | Weak differentiation | Recurring network; cross-category discovery; measurable advantages |
+| 15 | Data privacy and AI reliability | Data minimisation; explainable matching; human oversight |
+| 16 | Inaccurate recurring schedules | Schedule confirmation; temporary pauses; inactive-listing management |
+| 17 | Notification overload | User-defined frequency; match prioritisation; periodic summaries |
+| 18 | Platform complexity | Contextual interfaces; unified accounts with separate workflows; gradual feature introduction |
+
+These are proposed mitigations, not proven solutions. Their effectiveness requires testing.
+
+# 16 — Target users and launch strategy
+
+## Initial market: Working adults
+
+Potential users:
+- Office commuters.
+- Regular travellers.
+- Private vehicle owners.
+- Professional transportation providers.
+
+Initial objective:
+
+Establish reliable recurring transportation networks and validate route compatibility, provider participation and repeat usage.
+
+## Expansion: Education sector
+
+Potential users:
+- Students.
+- Educational institutions.
+- Approved transportation providers.
+- Institution-related recurring commuters.
+
+Expansion will require appropriate verification, institutional safeguards and applicable transportation arrangements.
+
+# 17 — Development roadmap
+
+## Phase 1: Private recurring carpooling
+
+- Account and profile system.
+- Route registration.
+- Search-first discovery.
+- Network-first discovery.
+- Individual journey listings.
+- Background matching.
+- Candidate ranking.
+- Advanced Search.
+- Individual confirmations.
+- Locked Sessions.
+- Cancellation management.
+- Foundational trust and safety.
+
+**Objective:** Validate recurring shared transportation.
+
+## Phase 2: Buses and vans
+
+- Provider onboarding.
+- Vehicle-specific algorithms.
+- Group bookings.
+- Passenger capacity management.
+- Individual confirmations.
+- Minimum occupancy rules.
+
+**Objective:** Validate group transportation demand.
+
+## Phase 3: Professional taxi marketplace
+
+- Professional provider onboarding.
+- Live availability.
+- Immediate transportation requests.
+- Scheduled professional journeys.
+- Commercial pricing.
+- Provider acceptance and booking management.
+
+**Objective:** Expand into professional on-demand transportation.
+
+## Phase 4: Advanced intelligence
+
+- Improved matching predictions.
+- Recurring group suggestions.
+- Dynamic adjustments.
+- Demand forecasting.
+- Improved route optimisation.
+- Better marketplace coordination.
+
+**Objective:** Improve marketplace efficiency through accumulated operational data.
+
+Regulatory review, appropriate insurance and foundational safety requirements must precede the launch of every applicable transport category, regardless of phase.
+
+# 18 — Unanswered questions
+
+These decisions remain open.
+
+### Market validation
+- How many people genuinely want to share journeys?
+- Which routes have sufficient demand?
+- How frequently will users participate?
+- What makes providers willing to participate?
+
+### Marketplace operations
+- What constitutes an acceptable route deviation?
+- How should recurring arrangements handle temporary changes?
+- How should group bookings handle minimum occupancy?
+- What happens when a confirmed participant becomes unavailable?
+
+### Economics
+- What commission structures are sustainable?
+- What are the actual variable costs per booking?
+- What prevents users from bypassing the platform?
+- What is the minimum viable marketplace density?
+
+### Trust and safety
+- What verification levels are appropriate for each category?
+- What insurance coverage is required?
+- How should emergency and disputed-cancellation cases be handled?
+
+### Technology
+- Which matching operations require machine learning?
+- What information should be retained for recurring matching?
+- How should vehicle-specific algorithms share common infrastructure?
+- What level of automation is appropriate?
+
+# 19 — Current product thesis
+
+**Carpooled aims to make existing transportation capacity more discoverable, accessible and efficiently shared by connecting passengers, private vehicle owners and professional transportation providers through a unified marketplace.**
+
+Its defining characteristics are:
+
+1. Bidirectional passenger and provider discovery.
+2. Search-first and network-first experiences.
+3. Continuous background matching.
+4. Separate matching strategies for different transportation categories.
+5. Recurring journey coordination.
+6. Individual participant confirmation.
+7. Transparent booking and cancellation commitments.
+8. An interface designed around minimum user effort.
+
+# 20 — Development philosophy
+
+Carpooled is an evolving product concept, not a validated business.
+
+Development should follow problem validation, research and practical experimentation.
+
+The initial objective is not to build the largest possible transportation application.
+
+It is to establish whether a concentrated network of compatible passengers and providers can reliably share transportation.
+
+Technology should support that objective rather than become the objective itself.
+
+AI should make the platform more useful in the background, not make the customer experience more complicated.
+
+The original Version 0.1 concept remains preserved as the historical starting point.
+
+---
+
+**ARCHIVE ENTRY: 002**
+
+*Carpooled evolved from the idea of discovering available seats into a bidirectional transportation marketplace, where passengers and providers can publish journeys, discover compatible candidates and establish recurring arrangements through continuous background intelligence.*
+
+**Document status:** Version 0.2 · Initial product requirements consolidated · Research and validation pending.||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||# CARPOOLED
+## Product Requirements Document (PRD) · Version 0.2.1
+
+**Project:** PuThulir 3.0 – AI Edition  
+**Document:** Carpooled Product Specification  
+**Version:** 0.2.1  
+**Date:** 18 November 2026  
+**Status:** Product direction refined · Research and validation pending  
+**Previous version:** Product Requirements Document · Version 0.2
+
+---
+
+# 00 — Version 0.2.1 changes
+
+This revision incorporates decisions made after reviewing Version 0.2.
+
+| Area | Version 0.2.1 decision |
+|---|---|
+| Initial target users | Working adults and regular commuters |
+| Initial use case | Repeated journeys, especially commuting |
+| Listing window | Approximately 24 hours as an adjustable default |
+| Transport scope | Private carpooling, shared auto journeys and professional taxi services |
+| Excluded category | Bike sharing |
+| Background matching | Event-triggered and scheduled matching processes |
+| Matching autonomy | Recommendations and tentative proposals; participant confirmation required |
+| Cancellation policy | Transparent compensation, exceptions and dispute handling |
+| Roadmap | Two phases instead of four |
+
+The original Version 0.1 idea and Version 0.2 requirements remain historical foundations. This revision does not imply that the product or its assumptions have been validated.
+
+# 01 — Product overview
+
+Carpooled is a unified marketplace for shared transportation.
+
+It connects people who need transportation with people and businesses that have available transportation capacity.
+
+The platform aims to support multiple transportation models:
+
+- Private recurring carpooling.
+- Scheduled shared transportation.
+- Shared auto journeys.
+- Professional and on-demand taxi services.
+- Group transportation through buses and vans.
+
+Carpooled combines three forms of discovery:
+
+1. Passenger-initiated discovery.
+2. Provider-initiated discovery.
+3. Background matching between compatible passengers and providers.
+
+**Central idea:**
+
+Make existing transportation capacity discoverable to people travelling along compatible routes, while using background intelligence to identify opportunities for shared transportation.
+
+# 02 — The problem
+
+Transportation capacity is often fragmented.
+
+- People travel along similar routes without knowing who else is making the same journey.
+- Private vehicle owners may have unused passenger seats.
+- Passengers lack one convenient place to discover suitable shared journeys.
+- Finding trustworthy people to share journeys with can be difficult.
+- Existing services often focus on particular vehicle types or journey categories.
+- Regular commuters repeatedly arrange transportation despite having predictable schedules.
+- Passengers may not know which available providers or journeys suit their route and timing.
+
+Carpooled intends to connect fragmented transportation demand and supply through one marketplace.
+
+These are **problem hypotheses**, not validated research findings.
+
+Research must establish how frequently these problems occur, who experiences them and why existing alternatives do not adequately address them.
+
+# 03 — Transportation categories
+
+Carpooled supports distinct transportation categories with different operating models.
+
+## 3.1 Private carpooling
+
+**Purpose:** Connect people who regularly travel towards compatible destinations.
+
+Potential users:
+- Office commuters.
+- People with recurring destinations.
+- Private vehicle owners.
+- Other eligible individuals with compatible schedules.
+
+Features:
+- Permanent route registration.
+- Recurring schedule registration.
+- Individual journey listings.
+- Advance journey discovery.
+- Available-seat management.
+- Compatible passenger discovery.
+- Recurring travel arrangements.
+
+Users can register a regular journey or publish an individual journey approximately 24 hours before departure.
+
+The 24-hour period is a **default discovery window**, not a mandatory restriction. It can be adjusted using actual usage patterns and marketplace data.
+
+## 3.2 Shared auto journeys
+
+**Purpose:** Make available auto-rickshaw transportation discoverable to passengers travelling along compatible routes.
+
+Potential users:
+- Regular commuters.
+- Passengers seeking shared transportation.
+- Eligible auto-rickshaw drivers and providers.
+
+Potential features:
+- Provider availability listings.
+- Route and destination information.
+- Passenger-to-provider discovery.
+- Compatible passenger grouping where operationally and legally permitted.
+- Fare and contribution transparency.
+- Booking acceptance and cancellation management.
+
+The exact operating model requires research into passenger-sharing practices, provider incentives and applicable transportation requirements.
+
+## 3.3 Professional taxi services
+
+**Purpose:** Support immediate and scheduled transportation through professional providers.
+
+Potential users:
+- Passengers requiring unplanned transportation.
+- Professional taxi drivers.
+- Independent eligible transportation providers.
+
+Features:
+- Immediate transportation requests.
+- Provider availability listings.
+- Scheduled professional journeys.
+- Passenger-to-provider matching.
+- Provider-to-passenger discovery.
+- Booking acceptance and cancellation management.
+
+Professional providers may participate regularly or occasionally, subject to applicable requirements.
+
+## 3.4 Buses and vans
+
+**Purpose:** Connect multiple passengers travelling towards common destinations.
+
+Potential users:
+- Bus operators.
+- Van operators.
+- Eligible transportation businesses.
+- Passengers requiring group transportation.
+
+Potential features:
+- Provider journey listings.
+- Available-capacity management.
+- Destination and route matching.
+- Multiple passenger bookings.
+- Group demand aggregation.
+- Individual passenger confirmations.
+
+Buses and vans will use vehicle-specific matching strategies.
+
+## 3.5 Excluded category
+
+Bike sharing is excluded from the current product scope.
+
+It can be reconsidered separately only if future research establishes a compelling reason to include it.
+
+# 04 — Target users and initial market
+
+## Initial target: Working adults and regular commuters
+
+The initial target is working adults who make repeated journeys, particularly daily or weekly commutes.
+
+The reasoning behind this choice:
+
+- Regular commuters often have predictable routes and schedules.
+- Repeated journeys create opportunities for recurring matches.
+- Working adults can generally manage their own travel arrangements and participation.
+- Auto-rickshaws and other forms of transport are already used for commuting in many areas.
+
+The initial target is a market-entry decision, not an assumption that every working adult is trustworthy or that all commuters want to share transportation.
+
+## Later expansion: Education sector
+
+Potential users:
+- Students.
+- Educational institutions.
+- Approved transportation providers.
+- Institution-related recurring commuters.
+
+Expansion will require appropriate verification, institutional safeguards and applicable transportation arrangements.
+
+# 05 — Two discovery experiences
+
+Carpooled supports both search-first and network-first discovery.
+
+## 5.1 Search-first
+
+Passengers and providers can immediately search for compatible journeys.
+
+Passenger inputs may include:
+- Starting location.
+- Destination.
+- Travel date.
+- Departure time.
+- Number of passengers.
+- Transportation preference.
+
+Provider inputs may include:
+- Starting location.
+- Destination.
+- Departure time.
+- Available capacity.
+- Transportation category.
+
+Carpooled searches existing listings and displays compatible candidates.
+
+This experience supports immediate, one-time and advance transportation requirements.
+
+## 5.2 Network-first
+
+Users register their regular travel patterns.
+
+Information may include:
+- Starting location.
+- Destination.
+- Regular departure time.
+- Return time.
+- Days of travel.
+- Available passenger capacity.
+- Relevant preferences.
+
+Carpooled identifies compatible users and providers in the background.
+
+It can suggest:
+- Recurring travel partners.
+- Compatible providers.
+- Potential shared journeys.
+- Standing transportation arrangements.
+
+Users should not have to repeat the same search every day.
+
+## 5.3 Combined experience
+
+Both discovery experiences operate within the same platform.
+
+Users can register recurring routes and still search for individual journeys.
+
+Neither experience requires a separate account or independent marketplace.
+
+# 06 — Bidirectional marketplace
+
+Both passengers and providers can publish routes and initiate matching.
+
+### Passenger-initiated discovery
+
+1. Passenger publishes a transportation requirement.
+2. Carpooled searches compatible providers.
+3. Suitable providers become discoverable.
+4. Passenger reviews available options.
+5. Required participants confirm the arrangement.
+
+### Provider-initiated discovery
+
+1. Provider publishes an available journey.
+2. Carpooled searches compatible passengers.
+3. Suitable passengers become discoverable.
+4. Provider reviews potential bookings.
+5. Required participants confirm the arrangement.
+
+### Background discovery
+
+Carpooled evaluates compatible routes and schedules without requiring users to actively search.
+
+It can identify opportunities when:
+- A new user registers a journey.
+- A provider publishes availability.
+- A route or schedule changes.
+- Available capacity changes.
+- A recurring journey becomes due for matching.
+- A scheduled reevaluation identifies new candidates.
+
+# 07 — AI and matching architecture
+
+AI is intended to operate primarily in the background.
+
+Carpooled is not intended to be a chatbot-based transportation application.
+
+Its intelligence layer should reduce the work required to discover, organise and maintain shared transportation arrangements.
+
+## 7.1 Matching intelligence
+
+Potential capabilities:
+
+1. Route compatibility analysis.
+2. Departure-time compatibility.
+3. Available-capacity evaluation.
+4. Recurring-pattern identification.
+5. Detour evaluation.
+6. Candidate ranking.
+7. Schedule-change detection.
+8. Alternative-provider discovery.
+9. Recurring-group suggestions.
+10. Demand forecasting.
+
+## 7.2 Background matching implementation
+
+Continuous matching does not mean an AI model must run constantly.
+
+The initial implementation can use:
+
+- Database queries to find compatible journeys.
+- Geospatial calculations for route and pickup compatibility.
+- Deterministic rules for eligibility and capacity.
+- Optimisation algorithms for candidate selection.
+- Event-triggered matching when relevant information changes.
+- Scheduled reevaluation for recurring journeys.
+
+This creates an ongoing matching experience without requiring an endless, continuously running computation loop.
+
+Machine learning can be introduced when sufficient historical data exists and measurable improvements justify it.
+
+## 7.3 Matching autonomy
+
+The system supports two levels of matching:
+
+- **Recommendation:** Carpooled identifies compatible candidates for users to review.
+- **Tentative proposal:** Carpooled proposes a possible arrangement that requires participant confirmation.
+
+AI must not independently lock bookings without the required confirmations.
+
+## 7.4 Vehicle-specific algorithms
+
+Different transportation categories require different matching strategies.
+
+**Private cars**
+- Route overlap.
+- Recurring schedules.
+- Available seats.
+- Pickup compatibility.
+- Acceptable detours.
+
+**Auto-rickshaws and taxis**
+- Provider availability.
+- Pickup distance.
+- Destination compatibility.
+- Passenger requirements.
+- Provider acceptance.
+- Applicable fare and sharing rules.
+
+**Vans**
+- Group demand.
+- Passenger capacity.
+- Pickup points.
+- Destination compatibility.
+
+**Buses**
+- Larger passenger capacity.
+- Scheduled stops.
+- Occupancy.
+- Route and schedule compatibility.
+
+These algorithms can share infrastructure without being forced into one universal matching model.
+
+## 7.5 AI implementation philosophy
+
+Use deterministic rules and optimisation algorithms for hard constraints and initial matching.
+
+Introduce machine-learning-based predictions where sufficient historical data and measurable benefits justify them.
+
+Safety-critical decisions must not be delegated to AI.
+
+# 08 — Candidate discovery and ranking
+
+Carpooled uses a best-match-first discovery experience.
+
+### Default discovery
+
+Display the most compatible candidates first.
+
+Ranking may consider:
+- Route compatibility.
+- Schedule compatibility.
+- Pickup convenience.
+- Available capacity.
+- Detour requirements.
+- Reliability information.
+- User-defined preferences.
+
+### Advanced Search
+
+Users can access all compatible candidates through Advanced Search.
+
+Default ranking must not restrict users to AI-selected recommendations.
+
+Users retain control over their choices.
+
+Hard requirements such as eligibility, capacity and applicable safety requirements cannot be bypassed through ranking preferences.
+
+# 09 — Booking and confirmation lifecycle
+
+The booking lifecycle must be consistent across transportation categories while accommodating category-specific rules.
+
+**Proposed states:**
+
+1. Listed / Requested.
+2. Matching.
+3. Match Proposed.
+4. Awaiting Confirmation.
+5. Locked Session.
+6. In Progress.
+7. Completed.
+
+Cancellation and dispute states operate alongside this lifecycle.
+
+## 9.1 Individual confirmation
+
+Every passenger and provider must confirm individually.
+
+A passenger cannot automatically become part of a confirmed group because another passenger accepted.
+
+## 9.2 Group booking requirements
+
+- Each passenger confirms individually.
+- The provider confirms the arrangement.
+- Available capacity must be respected.
+- Applicable minimum occupancy requirements must be satisfied.
+- The booking locks only when all required conditions are met.
+
+## 9.3 Locked Session
+
+A Locked Session represents a confirmed transportation arrangement.
+
+After locking:
+- Participants have agreed to the arrangement.
+- The applicable cancellation policy becomes effective.
+- Financial commitments are established.
+- Changes require relevant participant agreement or an applicable exception.
+
+# 10 — Cancellation and compensation policy
+
+**Core principle:** Cancellations after a Locked Session may create compensation obligations, but enforcement must be transparent, proportionate and fair.
+
+### Before locking
+
+Users can withdraw from tentative matches without the locked-session cancellation penalty.
+
+### After locking
+
+1. The cancelling party is identified.
+2. The applicable cancellation terms are evaluated.
+3. The affected party is notified.
+4. Any compensation due is calculated.
+5. The cancellation and payment status are recorded.
+6. The parties can access the relevant support and dispute process.
+
+### Policy requirements
+
+The policy must account for:
+- Cancellation timing.
+- Mutual cancellation.
+- No-shows.
+- Genuine emergencies.
+- Circumstances beyond either party's control.
+- Disputed cancellations.
+- Payment failures.
+- Provider inability to fulfil an arrangement.
+- Situations where the other party has also failed to meet their obligations.
+
+Compensation amounts must be disclosed before confirmation and follow transparent, fair and legally reviewed rules.
+
+### Account restrictions
+
+Outstanding, undisputed cancellation obligations may justify proportionate restrictions on new bookings.
+
+However:
+- A legitimate dispute must have a review process.
+- Payment-system failures must not automatically be treated as deliberate non-payment.
+- Users must be able to contact support.
+- Restrictions must not prevent users from accessing information needed to resolve a dispute.
+- Normal access should be restored when the obligation is settled or resolved.
+
+The exact compensation model and enforcement mechanism remain open for research and legal review.
+
+# 11 — Trust, verification and safety
+
+Trust is a foundational requirement.
+
+Potential features:
+- Identity verification.
+- Provider verification.
+- Driving credential verification where applicable.
+- Vehicle documentation verification.
+- Ratings and reviews.
+- Journey histories.
+- Transparent booking information.
+- Reporting and support.
+- Emergency assistance.
+- Incident management.
+
+## 11.1 Accident responsibility
+
+Responsibility must be determined according to the actual circumstances and applicable law.
+
+The platform cannot automatically declare the driver responsible for every accident.
+
+Carpooled must establish:
+- Appropriate insurance requirements.
+- Vehicle and provider eligibility.
+- Incident reporting.
+- Documentation and evidence preservation.
+- Support and escalation procedures.
+
+## 11.2 Passenger safety
+
+Passengers must be able to decline a proposed journey.
+
+If a passenger feels unsafe during a journey, Carpooled must provide appropriate assistance and reporting mechanisms.
+
+**Safety is a product requirement, not an unverified marketing claim.** Whether shared journeys are safer than particular alternatives must be established through evidence and appropriate safeguards.
+
+# 12 — Pricing and monetisation
+
+Private carpooling and commercial transportation must have separate pricing systems.
+
+### Private carpooling
+
+- Journey contribution.
+- Transparent cost-sharing arrangements.
+- Agreed participant contributions.
+
+### Professional transportation
+
+- Commercial fares.
+- Provider-defined pricing where permitted.
+- Applicable platform charges.
+- Booking and payment management.
+
+Potential revenue models:
+- Booking commissions.
+- Provider subscriptions.
+- Platform service fees.
+- Other category-specific models.
+
+Initial economic priorities:
+
+1. Separate monetisation models.
+2. Optimise operational costs.
+3. Measure contribution margin for each completed journey.
+
+Affordability is a proposed value proposition that requires comparison with existing alternatives.
+
+The business model remains unvalidated.
+
+# 13 — Product experience philosophy
+
+## The Lowest Resistance Principle
+
+**Carpooled should get out of the way and let customers follow the path of lowest resistance.**
+
+The application should minimise the effort required to discover, arrange and complete transportation.
+
+Design requirements:
+- Avoid unnecessary screens.
+- Avoid repeatedly requesting existing information.
+- Support background matching.
+- Avoid overwhelming notifications.
+- Display relevant information at the right time.
+- Keep advanced controls accessible without making them mandatory.
+- Let users make decisions without understanding the underlying AI.
+- Keep booking and confirmation processes straightforward.
+
+The goal is to make the application feel simple despite the complexity of its underlying systems.
+
+# 14 — Operational reliability
+
+Carpooled must handle the complete journey lifecycle, not just matching.
+
+Required capabilities:
+- Provider cancellation management.
+- Passenger cancellation management.
+- No-show handling.
+- Schedule changes.
+- Alternative-provider discovery.
+- Journey status updates.
+- Booking support.
+- Payment reconciliation.
+- Dispute management.
+
+Reliability information should consider completed journeys, punctuality and cancellations using transparent criteria.
+
+# 15 — Data privacy and security
+
+Carpooled may handle:
+- Identity information.
+- Location information.
+- Recurring schedules.
+- Journey histories.
+- Booking and payment records.
+
+Requirements:
+
+1. Collect only necessary information.
+2. Apply appropriate access controls.
+3. Establish data retention policies.
+4. Provide meaningful privacy controls.
+5. Protect location and schedule information.
+6. Explain why matches are recommended.
+7. Allow users to reject recommendations.
+8. Provide human support for serious disputes and safety concerns.
+
+# 16 — Risk register and mitigation strategies
+
+The following risks and mitigation directions remain proposals, not proven solutions.
+
+| No. | Problem | Proposed mitigation |
+|---:|---|---|
+| 1 | Marketplace liquidity | Geographic concentration; route-based communities; availability intelligence |
+| 2 | Empty search results | Alternative suggestions; persistent requests; notifications |
+| 3 | Route incompatibility | Route-overlap scoring; flexible time windows; detour constraints |
+| 4 | Listing-window limitations | Adjustable listing windows; automatic expiration; booking lifecycle |
+| 5 | Trust and verification | Layered verification; transparent profiles; support |
+| 6 | Passenger safety and accidents | Insurance framework; journey safety; incident response |
+| 7 | Disintermediation | Recurring-booking convenience; platform protections; mutual incentives |
+| 8 | Poor unit economics | Separate monetisation; operational automation |
+| 9 | Conflicting business models | Separate provider types; category-specific booking flows |
+| 10 | Provider availability | Availability listings; request matching; acceptance and cancellation rules |
+| 11 | Group transportation | Vehicle-specific algorithms; capacity management; demand aggregation |
+| 12 | Cancellations | Reliability information; replacement matching; transparent policies |
+| 13 | Regulatory complexity | Dedicated research and legal review before launch |
+| 14 | Weak differentiation | Recurring network; cross-category discovery; measurable advantages |
+| 15 | Data privacy and AI reliability | Data minimisation; explainable matching; human oversight |
+| 16 | Inaccurate recurring schedules | Schedule confirmation; temporary pauses; inactive-listing management |
+| 17 | Notification overload | User-defined frequency; match prioritisation; periodic summaries |
+| 18 | Platform complexity | Contextual interfaces; unified accounts with separate workflows; gradual introduction |
+
+# 17 — Development roadmap
+
+The roadmap is consolidated into two phases.
+
+## Phase 1 — Core shared-journey marketplace
+
+**Objective:** Establish and validate a functioning marketplace for recurring shared journeys and selected professional transport providers.
+
+Potential scope:
+- Account and profile system.
+- Working-adult commuter onboarding.
+- Route registration.
+- Recurring schedule registration.
+- Search-first discovery.
+- Network-first discovery.
+- Individual journey listings.
+- Private recurring carpooling.
+- Shared auto and selected professional provider listings.
+- Background matching.
+- Candidate ranking.
+- Advanced Search.
+- Individual confirmations.
+- Locked Sessions.
+- Cancellation management.
+- Foundational trust, safety and privacy systems.
+
+The initial launch should be geographically concentrated rather than attempting to serve every route simultaneously.
+
+**Success must be measured through actual participation, completed journeys, repeat usage, provider participation and marketplace reliability.**
+
+## Phase 2 — Expanded transportation network
+
+**Objective:** Expand transport categories and improve marketplace efficiency.
+
+Potential scope:
+- Bus and van provider onboarding.
+- Group bookings.
+- Passenger capacity management.
+- Minimum occupancy rules.
+- Expanded professional provider participation.
+- More advanced vehicle-specific matching.
+- Recurring group suggestions.
+- Dynamic schedule adjustments.
+- Demand forecasting.
+- Improved route optimisation.
+
+Expansion should depend on evidence from Phase 1, available resources and the feasibility of each transportation category.
+
+Regulatory review, appropriate insurance and foundational safety requirements must precede the launch of every applicable category, regardless of phase.
+
+# 18 — Unanswered questions
+
+These decisions remain open.
+
+### Market validation
+- How many people genuinely want to share journeys?
+- Which routes have sufficient demand?
+- How frequently will users participate?
+- What makes providers willing to participate?
+- Which commuter groups experience the greatest difficulty finding shared transportation?
+
+### Marketplace operations
+- What constitutes an acceptable route deviation?
+- How should recurring arrangements handle temporary changes?
+- How should group bookings handle minimum occupancy?
+- What happens when a confirmed participant becomes unavailable?
+- Which provider categories should be available in the initial pilot?
+
+### Economics
+- What commission structures are sustainable?
+- What are the actual variable costs per booking?
+- What prevents users from bypassing the platform?
+- What is the minimum viable marketplace density?
+- How much would passengers actually save compared with alternatives?
+
+### Trust and safety
+- What verification levels are appropriate for each category?
+- What insurance coverage is required?
+- How should emergency and disputed-cancellation cases be handled?
+- Which trust concerns prevent people from sharing journeys today?
+
+### Technology
+- Which matching operations require machine learning?
+- What information should be retained for recurring matching?
+- How should vehicle-specific algorithms share common infrastructure?
+- What level of automation is appropriate?
+- How frequently should background matching reevaluate journeys?
+
+# 19 — Current product thesis
+
+**Carpooled aims to make existing transportation capacity more discoverable, accessible and efficiently shared by connecting passengers, private vehicle owners and professional transportation providers through a unified marketplace.**
+
+Its defining characteristics are:
+
+1. Bidirectional passenger and provider discovery.
+2. Search-first and network-first experiences.
+3. Event-triggered and scheduled background matching.
+4. Separate matching strategies for different transportation categories.
+5. Recurring journey coordination.
+6. Individual participant confirmation.
+7. Transparent booking and cancellation commitments.
+8. An interface designed around minimum user effort.
+
+# 20 — Development philosophy
+
+Carpooled is an evolving product concept, not a validated business.
+
+Development should follow problem validation, research and practical experimentation.
+
+The initial objective is not to build the largest possible transportation application.
+
+It is to establish whether a concentrated network of compatible passengers and providers can reliably share transportation.
+
+Technology should support that objective rather than become the objective itself.
+
+AI should make the platform more useful in the background, not make the customer experience more complicated.
+
+The original Version 0.1 concept remains preserved as the historical starting point.
+
+---
+
+**ARCHIVE ENTRY: 003**
+
+*Carpooled evolved into a more focused product direction: begin with working adults and recurring journeys, make private and professional transport discoverable through one marketplace, and use event-driven background matching to reduce the effort of finding compatible travel arrangements.*
+
+**Document status:** Version 0.2.1 · Product direction refined · Market research, feasibility and validation pending.||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| 
