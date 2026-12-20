@@ -1019,3 +1019,7 @@ Do not paywall essential trust or safety measures. Do not encourage drivers to m
 7. Business Standard, reporting on the legal uncertainty around carpooling and state-level approaches, 3 July 2026: https://www.business-standard.com/industry/news/carpooling-india-legal-grey-area-motor-vehicle-aggregator-guidelines-126070300000_1.html
 
 **Research integrity:** Government guidance and platform terms are not a substitute for legal advice. Competitor terms describe those companies' own arrangements and do not automatically establish what Carpooled may do. Prices, membership plans and policies can change. All Carpooled prices, conversion rates, booking volumes and revenue projections remain hypothetical until tested. No actual Carpooled pilot, customer payment, subscription, revenue or profit is claimed.
+
+## Section 5 — Social and Environmental Impact
+
+TBD
