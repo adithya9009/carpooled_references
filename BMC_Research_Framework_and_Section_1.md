@@ -477,3 +477,167 @@ The following items require quotes, product decisions or primary research before
 **Pending validation:** Provider willingness to pay, selected commission model, actual payment flow and gateway agreement, hosting/routing architecture costs, fixed-cost budget, cancellation/refund assumptions and actual booking volume.
 
 **Status:** Preliminary financial model completed using transparent assumptions; commercial and cost validation pending.
+
+
+---
+
+# Section 2 addendum — Current private-carpooling scope and 10% fee scenario
+
+**Research snapshot:** 20 December 2026  
+**Status:** Illustrative financial scenario; not validated pricing or actual operating results.
+
+## 2.12 — Current-scope revision
+
+The current Carpooled concept is restricted to **private carpooling** for this research phase. Professional transport categories (commercial taxis, autos, vans/minibuses and buses) are deferred and must not be included in the current product scope, revenue forecast or break-even model.
+
+This addendum supersedes the earlier Section 2 assumption that a 10% commission applies only to professional transport bookings. For the requested scenario below, a **hypothetical 10% platform commission/fee is modelled on a private carpool journey's stated amount**. This is a financial what-if, not a recommendation or a validated pricing policy. Whether a percentage fee is compatible with the intended private cost-sharing model, relevant platform terms and applicable Indian law requires separate review. Do not describe the entire shared fare as Carpooled revenue.
+
+## 2.13 — Revised infrastructure assumptions
+
+The scenario models one completed journey and assumes a high-edit case: the customer selects pickup and destination once, then performs **four additional location reload/edit cycles**. Each additional cycle is assumed to trigger two Autocomplete Requests and one Routes Essentials request. The initial selection triggers four Autocomplete Requests and one Routes Essentials request.
+
+Average API events in this four-reload case:
+
+| Event | Calculation | Events |
+|---|---:|---:|
+| Native Maps SDK display | Five map displays | 5 |
+| Routes Essentials | 1 initial + 4 reloads | 5 |
+| Autocomplete Requests | 4 initial + (4 × 2) | 12 |
+
+**Important Maps SKU distinction:** This model assumes the native mobile Maps SDK, not Dynamic Maps. Google's India pricing table lists Maps SDK with unlimited usage and no per-event price; Dynamic Maps is a different SKU with a listed rate of $2.10 per 1,000 events after its free cap. The previous illustrative model incorrectly applied the Dynamic Maps rate to native Maps SDK displays. This addendum corrects that distinction. The model nevertheless removes Google's free usage allowances for billable Routes and Autocomplete events, applying the first published paid-tier rates from the first event.
+
+Google India rates used:
+- Maps SDK: $0 per map display (unlimited SKU).
+- Routes: Compute Routes Essentials: $1.50 per 1,000 requests.
+- Autocomplete Requests: $0.85 per 1,000 requests.
+
+Four-reload Google API cost:
+- Routes: 5 × $1.50 / 1,000 = $0.00750.
+- Autocomplete: 12 × $0.85 / 1,000 = $0.01020.
+- Native Maps SDK: 5 × $0 = $0.
+- Total = $0.01770 per journey.
+- At the illustrative exchange rate ₹90/USD: **₹1.593 per journey**.
+
+The exact Google billing SKU depends on implementation. Autocomplete session billing, Places Details calls, geocoding, map tiles, Navigation SDK, route matrices or other features could change the bill. This scenario counts only the stated SKUs and request pattern.
+
+## 2.14 — Oracle Cloud PAYG allocation
+
+Assumed OCI deployment:
+- VM.Standard.E4.Flex: 1 OCPU and 4 GB RAM.
+- 50 GB block volume.
+- Balanced block-volume performance: 10 VPUs/GB.
+- 730 operating hours per month.
+- PAYG rates, not Always Free capacity.
+- Oracle India published price list used for the INR calculation.
+
+| OCI component | Rate and calculation | Monthly estimate |
+|---|---|---:|
+| E4 OCPU | ₹2.3245/hour × 730 | ₹1,696.89 |
+| E4 memory | ₹0.13947/GB-hour × 4 GB × 730 | ₹407.25 |
+| Block storage | ₹2.37099/GB-month × 50 GB | ₹118.55 |
+| Block performance | ₹0.158066/VPU-GB-month × 10 × 50 GB | ₹79.03 |
+| **Total OCI PAYG** | | **₹2,301.72/month** |
+
+At 10,000 completed journeys per month, allocated OCI cost is:
+- ₹2,301.72 / 10,000 = **₹0.230172 per journey**.
+
+This is a single-VM cost model, not an uptime or high-availability guarantee. It excludes separate managed database, backup, monitoring, load balancer, support, data-transfer and redundancy costs. The exact region, billing configuration and boot-volume setup must be checked in OCI's cost estimator before purchase.
+
+## 2.15 — Payment-processing assumption
+
+The scenario assumes:
+- Razorpay standard domestic gateway benchmark: 2% of the full amount processed.
+- GST on the gateway fee: 18%.
+- Effective modelled gateway cost: 2% × 1.18 = **2.36% of the full fare**.
+- Carpooled processes the full fare, not merely its 10% fee.
+
+This is a deliberately conservative payment-flow assumption. Actual payment method, provider agreement, split-settlement structure and merchant pricing can change the fee. Standard UPI bank MDR and the gateway provider's own platform fee are not the same thing; use the merchant's written quote and settlement report for a real forecast.
+
+## 2.16 — 10% fee scenario: ₹200 and ₹500 journeys
+
+### Per-journey calculation
+
+| Item | ₹200 journey | ₹500 journey |
+|---|---:|---:|
+| Passenger's total payment / illustrative GBV | ₹200.00 | ₹500.00 |
+| Driver's 90% share | ₹180.00 | ₹450.00 |
+| Carpooled gross 10% fee | ₹20.00 | ₹50.00 |
+| Gateway at 2% of full fare | -₹4.00 | -₹10.00 |
+| GST on gateway fee (18%) | -₹0.72 | -₹1.80 |
+| Total gateway cost | -₹4.72 | -₹11.80 |
+| Google Maps APIs (four-reload case) | -₹1.593 | -₹1.593 |
+| OCI allocation at 10,000 journeys/month | -₹0.230 | -₹0.230 |
+| **Remaining contribution per journey** | **₹13.457** | **₹36.377** |
+
+Rounded presentation values:
+- ₹200 fare: approximately **₹13.46 remaining per completed journey**.
+- ₹500 fare: approximately **₹36.38 remaining per completed journey**.
+
+These amounts are **not net profit**. They are modelled contribution after the listed gateway and infrastructure costs, before Carpooled's own output GST/tax treatment and all omitted operating costs.
+
+### Monthly illustration at 10,000 completed journeys
+
+Assume all 10,000 journeys have the same fare in each separate scenario:
+
+| Item | All journeys at ₹200 | All journeys at ₹500 |
+|---|---:|---:|
+| Gross platform fees (10%) | ₹2,00,000 | ₹5,00,000 |
+| Gateway fees including GST | -₹47,200 | -₹1,18,000 |
+| Google Maps API cost | -₹15,930 | -₹15,930 |
+| OCI PAYG fixed monthly cost | -₹2,301.72 | -₹2,301.72 |
+| **Remaining modelled contribution** | **₹1,34,568.28** | **₹3,63,768.28** |
+
+This monthly result assumes the 10% fee is actually collected on all completed journeys, no failed/cancelled bookings are charged, and the payment gateway charges the full fare. It is not a forecast of actual demand.
+
+## 2.17 — Infrastructure-only break-even
+
+To cover only the modelled OCI monthly fixed cost, contribution before OCI allocation is:
+- ₹200 fare: ₹20 − ₹4.72 gateway − ₹1.593 Maps = ₹13.687.
+- ₹500 fare: ₹50 − ₹11.80 gateway − ₹1.593 Maps = ₹36.607.
+
+Break-even completed journeys to cover ₹2,301.72/month OCI:
+- ₹200 average fare: ₹2,301.72 / ₹13.687 = 168.18, rounded up to **169 journeys/month**.
+- ₹500 average fare: ₹2,301.72 / ₹36.607 = 62.88, rounded up to **63 journeys/month**.
+
+This is **infrastructure-only break-even**, not company break-even. It excludes all other fixed and variable operating costs. It also assumes the fee is legally and commercially usable for private carpooling.
+
+## 2.18 — Tax and omitted-cost sensitivity
+
+The contribution figures above do not deduct GST on Carpooled's own platform service revenue. The accounting result depends on whether the quoted 10% fee is GST-inclusive or GST-exclusive and on Carpooled's registration and tax treatment.
+
+If, purely as a sensitivity, the 10% fee is **GST-inclusive at 18%**, the platform's revenue before other costs would be ₹20/1.18 = ₹16.95 on a ₹200 fare and ₹50/1.18 = ₹42.37 on a ₹500 fare. After the same gateway, Maps and OCI allocation assumptions, the remaining amount would be approximately:
+- **₹10.41 per ₹200 journey**.
+- **₹28.75 per ₹500 journey**.
+
+If GST is charged on top of the 10% fee, the platform fee revenue may remain ₹20/₹50 before costs, but the customer/provider pays an additional tax amount. These are illustrative tax sensitivities, not tax advice or a determination of the applicable GST treatment.
+
+Still excluded from both scenarios:
+- SMS/OTP, push-notification providers and email.
+- Verification and trust/safety operations.
+- Refunds, chargebacks, fraud and failed-payment costs.
+- Customer support, moderation and dispute resolution.
+- Marketing and customer acquisition.
+- Salaries, development, maintenance and legal/compliance costs.
+- Backups, managed database, observability, redundancy and disaster recovery.
+- Taxes on Carpooled's revenue and any other statutory obligations.
+
+## 2.19 — Profitability conclusion and interpretation
+
+**Conclusion:** Under the stated assumptions, a 10% fee produces positive contribution after the modelled payment gateway and infrastructure costs in both fare examples:
+- Approximately ₹13.46 per ₹200 journey.
+- Approximately ₹36.38 per ₹500 journey.
+
+At 10,000 completed journeys per month, the modelled contribution is approximately ₹1.35 lakh if every journey is ₹200, or ₹3.64 lakh if every journey is ₹500. If the 10% fee is GST-inclusive, the illustrative contribution falls to about ₹10.41 and ₹28.75 per journey respectively.
+
+It is therefore **positive at the infrastructure-and-payment level**, but it cannot yet be called profitable as a business. A full profitability conclusion requires customer acquisition, support, verification, refunds, engineering, compliance, tax and other operating costs, as well as evidence that users/providers accept the fee. For private carpooling in particular, the percentage fee's compatibility with the intended cost-sharing model must be reviewed before treating it as a viable policy.
+
+## 2.20 — Sources for this addendum
+
+1. Google Maps Platform India pricing (Maps SDK, Routes Essentials, Autocomplete Requests): https://developers.google.com/maps/billing-and-pricing/pricing-india
+2. Google Maps Platform India pricing FAQ: https://developers.google.com/maps/billing-and-pricing/india/
+3. Oracle India OCI price list (E4 compute, memory, block storage and performance): https://www.oracle.com/in/cloud/price-list/
+4. Oracle OCI IaaS/PaaS service highlights (E4 shape details): https://www.oracle.com/in/cloud/iaas-paas/
+5. Razorpay standard Payment Gateway pricing: https://razorpay.com/pricing/
+6. Razorpay pricing explanation and 2% + applicable GST benchmark: https://razorpay.com/blog/razorpay-payment-gateway-pricing-explained/
+
+**Research integrity:** All booking volumes, four-reload behaviour, fee rates used as Carpooled assumptions, and journey mix are illustrative. Vendor prices are public reference rates, not a Carpooled contract or quote. No actual Carpooled revenue, profit, customer demand, provider acceptance or completed journeys are claimed.
