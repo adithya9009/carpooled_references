@@ -313,3 +313,167 @@ All URLs below were consulted for this research snapshot on 20 December 2026. St
 - Independent journalism provides context but can become outdated as apps change.
 - Carpooled's architecture, feature list and proposed matching logic are not proof of an implemented product.
 - No survey results, interviews, Carpooled usage metrics, completed bookings, financial results or measured environmental savings are asserted in this document.
+
+
+---
+
+# Section 2 — Unit economics: research and illustrative model
+
+## 2.1 Executive summary
+
+The correct unit for Carpooled's unit economics is **one successfully completed booking**. The full fare paid by a passenger is not Carpooled's revenue. Platform revenue is only the commission or service fee retained by Carpooled.
+
+For this contest model, the recommended starting hypothesis is:
+- **Private carpooling:** transparent cost-sharing between participants; no commercial commission is assumed in the base case.
+- **Professional transport bookings:** test a hypothetical 10% commission on completed bookings, charged to the provider or otherwise transparently disclosed.
+- **No revenue is recognised on an unsuccessful match or cancelled booking** in the base calculation.
+
+The 10% commission is a modelling assumption for scenario analysis. It is not a verified Carpooled price, an industry standard, or evidence of provider willingness to pay.
+
+## 2.2 Separate the transaction types
+
+| Transaction type | Journey money | Proposed Carpooled revenue in this model |
+|---|---|---|
+| Private carpool | Participants share eligible journey costs | ₹0 assumed platform commission in base case; any future service fee requires separate validation and clear disclosure |
+| Professional transport | Passenger pays a commercial fare to a provider | Hypothetical 10% provider commission on a completed booking |
+| Failed match / cancelled booking | No completed journey | ₹0 in the base case; do not assume a cancellation fee without a defined policy |
+
+This separation is important: private cost-sharing should not be described as taxi-style commercial revenue.
+
+## 2.3 Core formulas
+
+Let:
+- GBV = gross booking value (the full booking amount).
+- c = platform commission rate.
+- PG = payment gateway cost, including applicable tax on the gateway fee.
+- V = other variable operating cost attributable to the booking.
+- F = monthly fixed operating cost.
+- N = number of completed bookings per month.
+
+Then:
+
+1. **Platform revenue per booking** = GBV × c
+2. **Payment processing cost** = amount processed × gateway rate × (1 + GST rate on the gateway service)
+3. **Contribution per booking** = platform revenue − payment processing cost − other variable costs
+4. **Monthly contribution** = contribution per booking × N
+5. **Monthly operating result before excluded costs/taxes** = monthly contribution − F
+6. **Break-even completed bookings per month** = F ÷ contribution per booking, rounded up, provided contribution per booking is positive.
+
+Do not subtract the provider's fare payout from Carpooled revenue if the model records only Carpooled's commission as revenue. If the platform collects and remits the full fare, the payment-processing cost may nevertheless be calculated on the full amount processed.
+
+## 2.4 Published cost benchmarks
+
+### Payment gateway
+
+- Razorpay's published standard domestic Payment Gateway rate is 2% plus applicable GST, with no standard setup fee or annual maintenance charge described in its February 2026 article. The article also describes a limited new-merchant offer; this model does **not** rely on that offer. Actual rates depend on the merchant agreement, payment method and applicable terms.
+- Cashfree's published pricing article lists 1.95% for several domestic card, net-banking and wallet methods, excluding 18% GST, and says pricing differs by payment method. The model uses Razorpay's 2% reference rate as a simple conservative illustrative input, not as a selected vendor.
+
+### Routing and mapping
+
+Google Maps Platform publishes usage-based India pricing, including monthly free usage thresholds and per-event pricing for Routes APIs. Carpooled's proposed technical design instead identifies OSRM as its routing engine. Therefore:
+- Do not add Google Maps charges automatically to the base case.
+- If OSRM is self-hosted, account for the compute, storage, bandwidth, monitoring and maintenance needed to operate it.
+- If a paid maps/routing provider is later selected, calculate API cost from actual request volume and the relevant SKU.
+
+### Hosting
+
+AWS Lightsail publicly lists small virtual-server plans starting at US$5/month. This is only a reference point for a basic virtual server. It is not a complete production cost estimate and does not include a validated Carpooled architecture, high availability, managed database, backups, monitoring, security, support or scale requirements.
+
+### Sources
+1. Razorpay, “Payment Gateway Pricing and Fees Explained,” 13 February 2026: https://razorpay.com/blog/razorpay-payment-gateway-pricing-explained/
+2. Cashfree, “Payment Gateway Charges in India”: https://www.cashfree.com/blog/payment-gateway-charges-india-free-payment-gateway/
+3. Google Maps Platform India pricing: https://developers.google.com/maps/billing-and-pricing/pricing-india
+4. Google Maps Routes API billing: https://developers.google.com/maps/documentation/routes/usage-and-billing
+5. AWS Lightsail pricing: https://aws.amazon.com/lightsail/pricing/
+
+## 2.5 Illustrative base-case calculation
+
+This example demonstrates the calculation method. **Every business input below is hypothetical**, not an observed Carpooled transaction.
+
+### Assumptions
+
+| Input | Illustrative value | Classification |
+|---|---:|---|
+| Completed professional booking fare (GBV) | ₹500 | Hypothetical example |
+| Provider commission | 10% | Proposed assumption; unvalidated |
+| Gateway rate | 2% | Published Razorpay standard domestic rate used as benchmark |
+| GST on gateway fee | 18% | Applied to gateway service fee in this illustration |
+| Other variable costs per completed booking | ₹3 | Hypothetical allocation for routing/notifications/support |
+| Monthly fixed operating costs | ₹30,000 | Hypothetical contest scenario, not a vendor quote |
+
+### Calculation
+
+1. Platform revenue = ₹500 × 10% = **₹50.00**
+2. Gateway fee before GST = ₹500 × 2% = **₹10.00**
+3. GST on gateway fee = ₹10 × 18% = **₹1.80**
+4. Total payment processing cost = ₹10 + ₹1.80 = **₹11.80**
+5. Other variable costs = **₹3.00**
+6. Total variable cost = ₹11.80 + ₹3.00 = **₹14.80**
+7. Contribution per completed booking = ₹50 − ₹14.80 = **₹35.20**
+8. Contribution as a share of GBV = ₹35.20 ÷ ₹500 = **7.04%**
+9. Break-even bookings at ₹30,000 fixed cost = ₹30,000 ÷ ₹35.20 = 852.27, therefore **853 completed bookings per month**.
+
+This is contribution before fixed costs and before any costs not included in the illustrative model (for example, taxes on Carpooled's own revenue, refunds, fraud losses, insurance, compliance, salaries, marketing, customer acquisition, chargebacks and exceptional support).
+
+## 2.6 Sensitivity to commission rate
+
+Holding the ₹500 GBV, full-fare payment processing cost of ₹11.80, other variable cost of ₹3 and monthly fixed cost of ₹30,000 constant:
+
+| Commission assumption | Platform revenue | Contribution per booking | Break-even bookings/month |
+|---:|---:|---:|---:|
+| 5% | ₹25.00 | ₹10.20 | 2,942 |
+| 10% | ₹50.00 | ₹35.20 | 853 |
+| 12% | ₹60.00 | ₹45.20 | 664 |
+
+This illustrates why the commission rate, payment collection structure and provider willingness to pay materially affect viability. A higher commission improves the model mathematically but may reduce provider acceptance or booking conversion; that trade-off must be tested rather than assumed away.
+
+## 2.7 Payment-flow sensitivity
+
+The base case assumes the gateway processes the full ₹500 fare. If Carpooled instead collects only its ₹50 commission separately from the provider, the gateway fee may apply to that smaller collected amount, depending on the actual payment flow, gateway contract and settlement arrangement.
+
+Illustrative alternative:
+- Gateway fee = ₹50 × 2% = ₹1.00.
+- GST on gateway fee = ₹0.18.
+- Other variable cost = ₹3.00.
+- Contribution = ₹50 − ₹1.18 − ₹3 = **₹45.82**.
+- Break-even at ₹30,000 fixed cost = ₹30,000 ÷ ₹45.82 = 654.73, therefore **655 bookings/month**.
+
+This is not automatically achievable or necessarily the correct legal/accounting structure. It is a sensitivity case to show why the payment flow must be selected and verified.
+
+## 2.8 What the model does not yet include
+
+The following items require quotes, product decisions or primary research before a defensible full financial forecast can be produced:
+
+- Hosting for the selected backend, database, OSRM routing and backups.
+- Monitoring, security, logging and data retention.
+- Payment gateway rates under an actual merchant agreement and refund/chargeback costs.
+- Identity/provider verification costs and the scope of checks.
+- Customer support time per booking and escalation costs.
+- Marketing and customer acquisition cost.
+- Staff/developer costs and ongoing maintenance.
+- Legal, regulatory, insurance and compliance costs for each transport category.
+- Taxes on Carpooled's own revenue and the correct accounting treatment of collected fares.
+- Cancellation, refund, fraud and failed-payment rates.
+- Actual completed-booking volume and provider acceptance of the proposed commission.
+
+## 2.9 Research questions to validate
+
+1. Would professional transport providers accept a 10% commission, or would they prefer a fixed fee or subscription?
+2. Should the commission be charged only on completed bookings?
+3. Would the passenger pay the provider directly, or would Carpooled process the full fare?
+4. Would private carpool users accept any platform service fee, and what value would justify it?
+5. Which routing approach will be used: self-hosted OSRM, a paid provider, or a hybrid?
+6. What is the realistic monthly fixed-cost budget for the contest scenario?
+7. What booking cancellation and refund assumptions are reasonable?
+
+## 2.10 Recommended presentation wording
+
+> Carpooled's proposed revenue model separates private cost-sharing from commercial transport. Private carpool journeys are modelled as transparent expense-sharing, while professional transport bookings may generate platform revenue through a commission on completed bookings. For illustrative unit economics, the model assumes a ₹500 booking value and a 10% commission, producing ₹50 platform revenue. After an illustrative payment-processing cost of ₹11.80 and ₹3 in other variable costs, contribution is ₹35.20 per completed booking. With hypothetical monthly fixed costs of ₹30,000, the illustrative break-even point is 853 completed bookings per month. These are planning assumptions, not actual Carpooled financial results; they require validation with providers, payment providers and operating-cost quotes.
+
+## 2.11 Section 2 status
+
+**Completed:** Unit of analysis, formulas, separation of private and commercial transport economics, public payment/hosting/routing cost references, illustrative base case, commission sensitivity and break-even calculation.
+
+**Pending validation:** Provider willingness to pay, selected commission model, actual payment flow and gateway agreement, hosting/routing architecture costs, fixed-cost budget, cancellation/refund assumptions and actual booking volume.
+
+**Status:** Preliminary financial model completed using transparent assumptions; commercial and cost validation pending.
